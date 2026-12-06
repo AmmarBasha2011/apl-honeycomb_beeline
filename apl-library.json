@@ -1,0 +1,20 @@
+{
+  "name": "honeycomb_beeline",
+  "package": "honeycomb-beeline",
+  "version": "1.0.0",
+  "title": "مكتبة honeycomb_beeline — مكتبة beeline للغة APL للغة APL",
+  "description": "مكتبة beeline للغة APL. كلمات عربية للغة APL تلف حزمة beeline.",
+  "entry": "honeycomb_beeline_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "honeycomb-beeline"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "honeycomb_beeline"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-honeycomb_beeline"
+}
